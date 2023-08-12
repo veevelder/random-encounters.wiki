@@ -9,6 +9,6 @@ Will not trigger an encounter if players are already in combat.
 *NEW FEATURE* You can now roll from Compendiums!
 
 
-## Current System supports
+## Current System Support
 
 This module should work for any system.
