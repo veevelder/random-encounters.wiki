@@ -12,4 +12,5 @@ There are a few steps to remove these old random encounters to clear up the queu
       * Run the following command with every ID `game.Gametime.clearTimeout( ID_NUMBER_HERE )` replace `ID_NUMBER_HERE` with the ID
 * Once all the old random encounter events have been removed you can then re-save your Random Encounters
 
-![About-Time Issues](images/about-time-management.png)
+
+![about-time-management](https://github.com/veevelder/random-encounters/assets/5912400/e30a773d-efc8-44d5-b195-4d288c74edf6)
