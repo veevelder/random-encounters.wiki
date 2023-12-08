@@ -8,6 +8,7 @@ Will not trigger an encounter if players are already in combat.
 
 *NEW FEATURE* You can now roll from Compendiums!
 
+*NEW FEATURE* Now Supports Better Rolltables!
 
 ## Current System Support
 
