@@ -1,41 +1,44 @@
-If you have a random encounter that only needs to happen within a specific area or room within a scene you can using the drawing tools to create a room/area. Make sure to name the drawing, Random Encounters will check for use the name to find the room/area to check if Player Characters are within the room.
+**NOTE:** This feature has changed slightly. This module now uses the [Tagger](https://github.com/fantasycalendar/FoundryVTT-Tagger) Module to identify rooms/areas on a scene. The methods are relativity the same with a slight modification which will be called out below.
 
-**NOTE:** if no player characters are within a room and you trigger a random encounter, either by hitting the hot key or the specified time is reached, not chat box will be displayed.
+If you have a random encounter that only needs to happen within a specific area or room within a scene you can use the drawing tools to create a room/area.
+  * (NEW METHOD) - Make sure to add a tag name to the drawing. Random Encounters will check the tag name to find the room/area to check if Player Characters are within the room.
+  * (OLD METHOD) - Make sure to name the drawing, Random Encounters will check for use the name to find the room/area to check if Player Characters are within the room.
+
+**NOTE:** if no player characters are within a room and you trigger a random encounter, either by hitting the hot key or the specified time is reached, no chat box will be displayed.
 
 ## RollTable
-![rnd-room-rolltable-settings](https://github.com/veevelder/random-encounters/assets/5912400/3e153b90-ddb2-4b70-93d2-f5e86c7c4820)
+![image](https://github.com/user-attachments/assets/e4d1353f-4178-48c8-9782-d459fb7961de)
 
-Defined two room Random Encounter RollTables.
+
+Defined three room Random Encounter RollTables.
 
 ## Room/Area Drawings
-![rnd-rooms-setup](https://github.com/veevelder/random-encounters/assets/5912400/f601f8fd-6fb4-47df-8ce6-1ea6cf32436d)
+![image](https://github.com/user-attachments/assets/04a8ab7f-1f63-48c3-94cc-c30c9b796288)
 
 Use the drawing tools to create a drawing, Random Encounter can use either the Rectangle, Ellipse, or Polygon drawings to determine the area/room trigger.
 
-**NOTE:** make sure to name the drawing using the Text Label settings. This will be used to tie back to the Random Encounter.
+### New Method with Tags
+![image](https://github.com/user-attachments/assets/1b9b4f5a-aed1-4d44-9bfa-e257d41b98d9)
 
-![drawing-settings](https://github.com/veevelder/random-encounters/assets/5912400/739fe326-08ce-4393-9558-37c4b4da2fe6)
+Add a tag name to the Tagger entry box, make sure to click on the `Add tags` button before closing the window. See the [Tagging ReadMe](https://github.com/fantasycalendar/FoundryVTT-Tagger?tab=readme-ov-file#dialogs) for more information.
+
+### Old Method with Labels
+![image](https://github.com/user-attachments/assets/a585d595-be9e-4a91-9ee7-ea47caa3c761)
+
+Make sure to name the drawing using the Text Label settings. This will be used to tie back to the Random Encounter.
 
 ## Random Encounter Settings
-![rnd-room-settings](https://github.com/veevelder/random-encounters/assets/5912400/d65b6fc2-52e7-4b61-bc1c-9b9f3838aeab)
+![image](https://github.com/user-attachments/assets/17a8fd86-c418-4d87-94cb-90609613b486)
 
-If you have a random encounter that only needs to happen within a specific area or room within a scene you can using the drawing tools to create a room/area. Make sure to name the drawing, Random Encounters will check for use the name to find the room/area to check if Player Characters are within the room.
+When creating a Room Random Encounter, make sure to specify in the `Room` option any number of rooms (comma separated list) to check. The module will check if any player character tokens are within the defined rooms that match.
 
-**NOTE:** if no player characters are within a room and you trigger a random encounter, either by hitting the hot key or the specified time is reached, not chat box will be displayed.
+### New Method with Tags
+Make sure that the room names listed match exactly to the defined drawing tags
+
+### Old Method with Labels
+Make sure that the room names listed match exactly to the defined drawing Lable
 
 ## Trigger Random Encounter
-![rnd-rooms-roll](https://github.com/veevelder/random-encounters/assets/5912400/170e9096-2433-4242-8e7e-cb4c9b17c626)
+![image](https://github.com/user-attachments/assets/99d758f6-f652-4a49-9aad-8ac6b9aa83de)
 
-Rolling for a random encounter in the test room.
-
-First chat box is a success of a random encounter trigger.
-
-Second chat box is a failure of a random encounter trigger.
-
-![rnd-rooms-roll2](https://github.com/veevelder/random-encounters/assets/5912400/64d0ee0a-b45b-4aa4-a2a1-ce9531d87aea)
-
-Rolling for a random encounter in the test1 room.
-
-First chat box is a success of a random encounter trigger.
-
-Second chat box is a failure of a random encounter trigger.
+Rolling for a random encounter in a single room
